@@ -41,7 +41,7 @@ Pruebas de la capa de persistencia usando `@DataJpaTest` con base de datos H2 en
 
 ## Evidencia de cobertura JaCoCo
 
-![Reporte JaCoCo](jacoco-report.png)
+![Reporte JaCoCo](capturas/reporte.png)
 
 | Paquete | Instrucciones | Branches | Líneas |
 |---|---|---|---|
